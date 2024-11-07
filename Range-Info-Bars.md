@@ -1,5 +1,3 @@
-# Range Info Bars
-
 Range info bars are used to display progress bars for entities that represent a measurable range, such as fuel levels, battery charge, or remaining range. These bars provide a visual representation of how much of a resource is left, making it easy to monitor critical vehicle metrics at a glance.
 
 ### Key Features of Range Info Bars
