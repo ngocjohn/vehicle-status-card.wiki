@@ -10,7 +10,7 @@ Image slides allow you to upload or link images that will be displayed in a rota
 
 The latest release introduces advanced swiper configuration options, allowing for more control over how images are displayed.
 
-#### Swiper Configurable Options:
+### Swiper Configurable Options:
 
 - **Max Height**: Set the maximum height for the image slides.
 - **Max Width**: Set the maximum width for the image slides.
