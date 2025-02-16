@@ -8,7 +8,7 @@ The mini map feature displays a real-time map within the card, tracking the loca
 
 The mini map provides an easy way to keep track of where your vehicle is at all times, directly on the card.
 
-<detail>
+<details>
 <summary>Maptiler Popup</summary>
 
 For detailed maps popup, get a MapTiler API Key by following these steps:
@@ -20,6 +20,6 @@ For detailed maps popup, get a MapTiler API Key by following these steps:
 3. In config editor paste key into Mini Map configuration > Maptiler API
 4. Click Save
 
-</detail>
+</details>
 
 ![Config mini map](assets/config-mini-map.gif)
