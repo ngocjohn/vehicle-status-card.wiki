@@ -11,3 +11,42 @@ Group indicators allow you toThis is useful when you want to track the status of
 For instance, you could create a group indicator to monitor the lock status of all car doors, or to show the pressure levels of all tires at once. Group indicators help to keep the interface cleaner and more organized by bundling similar entities together.
 
 ![Indicators](assets/config-indicators.gif)
+
+<details>
+<summary>Yaml Example</summary>
+
+```yaml
+indicators:
+  single:
+    - entity: lock.car_lock
+      action_config:
+        tap_action:
+          action: more-info
+    - entity: sensor.car_state_of_charge
+      action_config:
+        tap_action:
+          action: more-info
+  group:
+    - name: Tires
+      items:
+        - entity: sensor.car_tire_pressure_front_left
+          name: Front left
+        - entity: sensor.car_tire_pressure_front_left
+          name: Front right
+        - entity: sensor.car_tire_pressure_front_left
+          name: Rear left
+        - entity: sensor.car_tire_pressure_front_left
+          name: Rear right
+      icon: mdi:car-tire-alert
+    - name: Windows
+      items:
+        - entity: cover.living_room_window
+          name: Front Left
+          action_config: {}
+          icon: mdi:car-door
+        - entity: sensor.amg_window_rearright
+          action_config: {}
+          name: Rear Right
+      icon: mdi:car-door
+```
+</details>

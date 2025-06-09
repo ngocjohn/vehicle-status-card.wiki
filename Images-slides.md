@@ -2,9 +2,12 @@ Image slides allow you to upload or link images that will be displayed in a rota
 
 ### Key Features
 
-- **Image Upload**: You can upload images directly or link to external image URLs.
-- **Slideshow**: The images can automatically cycle through at set intervals, offering a dynamic visual experience.
-- **Customization**: Control the dimensions of the images, the transition effects between slides, and various other options to customize the slideshow to your liking.
+- **Image Upload & Linking**: You can upload images directly from your device or link to external image URLs (e.g., snapshots, maps, rendered dashboards).
+- **Slideshow**: The images cycle through automatically at defined intervals, offering a dynamic visual display.
+- **Customization**: Fine-tune the appearance with options like max width/height, transition speed, slideshow effects, and more.
+- **Editor Preview**: When adding images in the UI editor, a live preview of each image is shown—helping you see exactly how your card will look.
+- **Drag-and-Drop Reordering**: Easily rearrange the order of your images directly in the editor using drag-and-drop. No need to manually adjust the configuration.
+
 
 ### New Swiper Configuration Options
 
@@ -22,5 +25,31 @@ The latest release introduces advanced swiper configuration options, allowing fo
   - `slide`: A classic sliding effect.
   - `fade`: A smooth fade between images.
   - `coverflow`: A 3D coverflow effect that adds depth to the transition.
+- **Hide Pagination**: Whether hide the pagination bullets.
 
 ![Images slides](assets/config-images.gif)
+
+<details>
+<summary>Yaml Example</summary>
+
+```yaml
+images:
+  - title: sample-car-3.png
+    url: >-
+      https://raw.githubusercontent.com/ngocjohn/vehicle-status-card/refs/heads/main/assets/sample-images/sample-car-3.png
+  - title: sample-car-2.png
+    url: >-
+      https://raw.githubusercontent.com/ngocjohn/vehicle-status-card/refs/heads/main/assets/sample-images/sample-car-2.png
+  - title: sample-car-1.png
+    url: >-
+      https://raw.githubusercontent.com/ngocjohn/vehicle-status-card/refs/heads/main/assets/sample-images/sample-car-1.png
+  images_swipe:
+    max_height: 150
+    delay: 5000
+    max_width: 450
+    autoplay: true
+    loop: true
+    hide_pagination: true
+    effect: slide
+```
+</details>

@@ -2,13 +2,58 @@ The layout configuration controls how elements within the vehicle status card ar
 
 ### Key Features
 
-- **Theme Configuration**: Customize the card’s appearance with a chosen theme (`auto`, `light`, or `dark` mode), allowing you to match it with your Home Assistant interface or personal preference.
-- **Button Grid Layout**: Control the layout of the buttons by specifying the number of rows (`rows`) and whether swipe gestures (`swipe`) are enabled for easier navigation, especially on mobile devices.
-- **Visibility Controls**: Choose which elements to show or hide on the card, including:
-  - **Button Notify**: Show or hide notification indicators on buttons.
-  - **Mini Map**: Toggle the visibility of the mini map.
-  - **Buttons, Indicators, Range Info, and Images**: Control the visibility of each major card component, making it easy to declutter the interface based on user preference.
+- **Theme Configuration**: Customize the card’s overall appearance using a theme mode:
+  - `auto`: Automatically switches based on your system or dashboard theme.
+  - `light`: Use a light background and styling.
+  - `dark`: Use a dark theme optimized for low-light environments.
 
-This configuration gives you full flexibility to design the card’s layout and optimize it for different devices or user preferences.
+  ![Config layout theme](assets/config-layout-theme.gif)
 
-![Config layout](assets/config-layout.gif)
+- **Button Grid Layout**:
+  - Set the number of **rows** for displaying buttons.
+  - Enable **swipe gestures** for smooth scrolling on mobile devices.
+  - Choose between **vertical or horizontal layout** for each button using the new `layout` option.
+  - Apply a **transparent background** to buttons for a cleaner, more integrated visual style.
+
+  ![Config layout](assets/config-layout-buttons.gif)
+
+- **Visibility Controls**: Toggle the display of individual card sections to match your needs:
+  - **Card Name**
+  - **Mini Map**
+  - **Buttons**
+  - **Indicators**
+  - **Range Info**
+  - **Images**
+  - **Button Notifications**
+
+- **Section Reordering**: Easily **rearrange the order** in which the main sections appear on the card. This lets you prioritize the content most relevant to your use case, whether that's vehicle status, location, or custom buttons.
+
+  This configuration gives you full flexibility to design the card’s layout and optimize it for different devices or user preferences.
+
+  ![Config layout](assets/config-layout-hide-order.gif)
+
+<details>
+<summary>Yaml Example</summary>
+
+```yaml
+layout_config:
+  button_grid:
+    rows: 2
+    columns: 2
+    swipe: true
+    button_layout: horizontal
+    transparent: false
+  hide:
+    button_notify: false
+    buttons: false
+    images: true
+    indicators: false
+    range_info: true
+    mini_map: true
+    card_name: false
+    map_address: false
+  section_order:
+    - header_info
+    - buttons
+```
+</details>
