@@ -13,4 +13,4 @@ Here are some useful links to help you get started:
 - [Layout Configurations](Layout-configurations)
 
 ### Full example configuration
-- [Full Example Configuration](./UI-Editor.md)
+- [Full Example Configuration](UI-Editor)
